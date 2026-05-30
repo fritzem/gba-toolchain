@@ -18,7 +18,7 @@ unset(CMAKE_SIZEOF_VOID_P) # Restore (to allow normal language detection)
 set(CMAKE_TRY_COMPILE_TARGET_TYPE STATIC_LIBRARY)
 
 # Default linker flags
-string(APPEND CMAKE_EXE_LINKER_FLAGS_INIT " -mthumb -Wl,-n -Wl,--gc-sections -Wl,--no-warn-rwx-segments -Wl,-Map=% -nostartfiles")
+string(APPEND CMAKE_EXE_LINKER_FLAGS_INIT " -mthumb -Wl,-n -Wl,--gc-sections -Wl,-Map=% -nostartfiles")
 
 # Detect the presence of libnano
 execute_process(
